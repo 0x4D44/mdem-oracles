@@ -1,0 +1,7 @@
+# Generated oracle data. Recreate it with scripts/provision.py.
+/generated/
+
+# Local Python and editor state.
+__pycache__/
+*.py[cod]
+.DS_Store
