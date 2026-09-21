@@ -1,0 +1,6 @@
+[submodule "sources/80386"]
+	path = sources/80386
+	url = https://github.com/SingleStepTests/80386.git
+[submodule "tools/moo"]
+	path = tools/moo
+	url = https://github.com/dbalsom/moo.git
