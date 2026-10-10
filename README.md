@@ -53,6 +53,10 @@ checkouts, remain the authoritative terms and attribution for those upstream wor
 
 Please preserve the upstream notices when redistributing or mirroring this data.
 
+## Retail-capture screenshots
+
+[`retail-captures/`](retail-captures/README.md) archives Win16 screenshots used as mdem bug evidence; their content is not covered by the MIT licence.
+
 ## Layout
 
 See [ARCHITECTURE-GUIDE.md](ARCHITECTURE-GUIDE.md) for the source-to-generated data
