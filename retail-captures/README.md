@@ -20,6 +20,8 @@ Most captures were 8-bit palettised BMPs. They are stored as PNGs with the same
 palette and the same pixel indices. PNGs that already existed as evidence (crops,
 side-by-side comparisons, text-mode frames) are copied byte for byte.
 
+`hpux/<topic>/` holds captures from HP-UX guests on the emulated HP 9000/712, each with its own `README.md` (the mdem commit that made it, and file hashes); `win16/MANIFEST.tsv` and the verifier cover `win16/` only.
+
 ## Integrity
 
 `win16/MANIFEST.tsv` has one row per image: record, PNG path, source path, source

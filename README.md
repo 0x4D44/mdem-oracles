@@ -55,7 +55,7 @@ Please preserve the upstream notices when redistributing or mirroring this data.
 
 ## Retail-capture screenshots
 
-[`retail-captures/`](retail-captures/README.md) archives Win16 screenshots used as mdem bug evidence; their content is not covered by the MIT licence.
+[`retail-captures/`](retail-captures/README.md) archives Win16 screenshots used as mdem bug evidence, and HP-UX 9.07 Color Recovery screenshots under `hpux/`; their content is not covered by the MIT licence.
 
 ## Layout
 
